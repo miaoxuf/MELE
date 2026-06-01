@@ -21,31 +21,6 @@ Set your LLM API key in `cfg/llm_client/openai.yaml`:
 Other providers have configs under `cfg/llm_client/`; selecting one may
 require installing that provider's SDK.
 
-## Running
-
-    python main.py                 # default problem=MOP, llm_client=openai
-    python main.py problem=mokp
-    python main.py problem=motsp
-
-Override loop parameters from the command line:
-
-    python main.py problem=motsp pop_size=10 max_fe=400 repeat=5
-
-Running `main.py` resets the workspace: it clears `evolve/`,
-`generation_best/`, `outputs/` and truncates `thoughtbase/`.
-
-## Evaluating a single candidate
-
-Each evaluator can score one candidate file directly. Point `GPT_PATH` at any
-Python file that defines `next_generation(...)` (the seeds in `experts/` are
-valid examples once the `<next_generation>` wrapper tags are removed) and
-`MELA_DATASET` at the matching dataset:
-
-    set GPT_PATH=path\to\candidate.py
-    set MELA_DATASET=evaluators\motsp\dataset\motsp_train.pkl
-    python evaluators\motsp\main.py . test
-
-The evaluator prints the aggregated metric on the last line of stdout.
 
 ## Layout
 

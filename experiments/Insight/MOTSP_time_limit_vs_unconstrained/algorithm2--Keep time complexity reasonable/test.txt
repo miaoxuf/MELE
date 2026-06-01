@@ -1,0 +1,58 @@
+C:\Users\z2025043\LLMCG-MOEA-master\venv310\Scripts\python.exe C:\Users\z2025043\Desktop\MMELA_update\evaluators\motsp\test_hv_tracking.py 
+Using 10 parallel processes for solving...
+Total 20 instances, each running 10 times
+Instance 0: ref_min=[10.63656417 10.55325689], ref_max=[146.84762035 151.24295066]
+Instance 1: ref_min=[10.03632099 10.40820817], ref_max=[131.01954532 125.53385108]
+Instance 2: ref_min=[10.02703147  9.78315094], ref_max=[119.8378542  121.00405268]
+Instance 3: ref_min=[7.85466699 8.05512228], ref_max=[75.51202697 77.1889415 ]
+Instance 4: ref_min=[9.26737196 9.24316019], ref_max=[ 96.27333844 101.37602575]
+Instance 5: ref_min=[10.05382035  9.96843845], ref_max=[131.98716707 129.13174529]
+Instance 6: ref_min=[ 9.91046776 10.24301821], ref_max=[112.20042836 118.20570485]
+Instance 7: ref_min=[9.51694767 9.81969722], ref_max=[110.50434202 105.21936119]
+Instance 8: ref_min=[5.68627146 4.91144847], ref_max=[69.28881246 63.07275368]
+Instance 9: ref_min=[8.22186337 6.57356919], ref_max=[ 87.32631597 109.4059532 ]
+Instance 10: ref_min=[6.51945671 6.64111971], ref_max=[156.2061113  137.44235529]
+Instance 11: ref_min=[6.45914496 4.82397546], ref_max=[51.01729392 25.76234998]
+Instance 12: ref_min=[5.50234106 6.02216532], ref_max=[44.89507299 49.68039293]
+Instance 13: ref_min=[6.913956   7.35503759], ref_max=[68.64138721 77.54405205]
+Instance 14: ref_min=[7.34876164 6.77240068], ref_max=[54.2848002  46.11064677]
+Instance 15: ref_min=[8.34471864 8.44531819], ref_max=[66.66047361 74.14705316]
+Instance 16: ref_min=[9.51824319 9.34328121], ref_max=[92.96235995 92.25437734]
+Instance 17: ref_min=[7.45032422 7.62636553], ref_max=[55.27399393 54.57205726]
+Instance 18: ref_min=[8.10180062 8.37642983], ref_max=[73.66808604 74.77638272]
+Instance 19: ref_min=[8.89743189 8.17467273], ref_max=[102.47407193  84.00008124]
+[Instance 1/20] K=2, N=190 | HV(mean over 10) = 0.770553 | 1-HV = 0.229447 | Time = 29630.514s
+[Instance 2/20] K=2, N=172 | HV(mean over 10) = 0.770797 | 1-HV = 0.229203 | Time = 24807.789s
+[Instance 3/20] K=2, N=152 | HV(mean over 10) = 0.766971 | 1-HV = 0.233029 | Time = 18357.772s
+[Instance 4/20] K=2, N=102 | HV(mean over 10) = 0.755349 | 1-HV = 0.244651 | Time = 7448.354s
+[Instance 5/20] K=2, N=136 | HV(mean over 10) = 0.760075 | 1-HV = 0.239925 | Time = 14067.631s
+[Instance 6/20] K=2, N=165 | HV(mean over 10) = 0.771167 | 1-HV = 0.228833 | Time = 21895.254s
+[Instance 7/20] K=2, N=149 | HV(mean over 10) = 0.762973 | 1-HV = 0.237027 | Time = 17835.673s
+[Instance 8/20] K=2, N=148 | HV(mean over 10) = 0.763859 | 1-HV = 0.236141 | Time = 17378.009s
+[Instance 9/20] K=2, N=100 | HV(mean over 10) = 0.928556 | 1-HV = 0.071444 | Time = 7445.464s
+[Instance 10/20] K=2, N=150 | HV(mean over 10) = 0.909520 | 1-HV = 0.090480 | Time = 17931.149s
+[Instance 11/20] K=2, N=200 | HV(mean over 10) = 0.924403 | 1-HV = 0.075597 | Time = 30316.552s
+[Instance 12/20] K=2, N=100 | HV(mean over 10) = 0.755838 | 1-HV = 0.244162 | Time = 7474.643s
+[Instance 13/20] K=2, N=150 | HV(mean over 10) = 0.779939 | 1-HV = 0.220061 | Time = 18009.957s
+[Instance 14/20] K=2, N=200 | HV(mean over 10) = 0.785748 | 1-HV = 0.214252 | Time = 32928.565s
+[Instance 15/20] K=2, N=100 | HV(mean over 10) = 0.731740 | 1-HV = 0.268260 | Time = 7087.386s
+[Instance 16/20] K=2, N=150 | HV(mean over 10) = 0.738321 | 1-HV = 0.261679 | Time = 17648.514s
+[Instance 17/20] K=2, N=200 | HV(mean over 10) = 0.748074 | 1-HV = 0.251926 | Time = 34803.485s
+[Instance 18/20] K=2, N=100 | HV(mean over 10) = 0.747634 | 1-HV = 0.252366 | Time = 8279.799s
+[Instance 19/20] K=2, N=150 | HV(mean over 10) = 0.747809 | 1-HV = 0.252191 | Time = 18933.531s
+[Instance 20/20] K=2, N=200 | HV(mean over 10) = 0.739605 | 1-HV = 0.260395 | Time = 31952.538s
+
+=== FINAL TEST RESULTS ===
+Average Hypervolume (HV): 0.782946
+Average (1-HV): 0.217054
+Average solve time per instance: 19211.629s
+Total test time: 385858.413s
+Tested on 20 instance(s)
+Outputs saved to: C:\Users\z2025043\Desktop\MMELA_update\outputs\motsp_test\20251006_195304
+
+=== Generating HV Tracking Report ===
+Detailed HV data saved to: C:\Users\z2025043\Desktop\MMELA_update\outputs\motsp_test\20251006_195304\hv_detailed.csv
+Average HV data saved to: C:\Users\z2025043\Desktop\MMELA_update\outputs\motsp_test\20251006_195304\hv_average.csv
+Traceback (most recent call last):
+
+进程已结束，退出代码为 1

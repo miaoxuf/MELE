@@ -1,0 +1,26 @@
+# You MUST return ONLY one XML block in your final answer:
+
+# <next_generation>
+# import numpy as np
+#
+# def next_generation(pops, search_trajectory, xlb, xub, POP_SIZE, N_P, current_gen, max_gen):
+#       """
+#       Build a new population for multi-objective continuous optimization (MOP).
+#       INPUT:
+#         - pops: dict containing {'individuals': numpy.ndarray (POP_SIZE, N_P), 'rankings': numpy.ndarray (POP_SIZE,)}
+#         - search_trajectory: dict with historical search data {'individuals': array, 'objectives': array, 'rankings': array}
+#         - xlb: (N_P,) numpy array, lower bounds for decision variables
+#         - xub: (N_P,) numpy array, upper bounds for decision variables
+#         - POP_SIZE: int, population size
+#         - N_P: int, number of decision variables (problem dimension)
+#         - current_gen: int, current generation number
+#         - max_gen: int, maximum number of generations
+#       OUTPUT:
+#         - new_pop: (POP_SIZE, N_P) numpy array of real-valued solutions
+#
+#       CONSTRAINTS:
+#         - Each solution must be real-valued vector within bounds: xlb <= solution <= xub
+#         - Handle boundary constraints properly
+#
+#
+# </next_generation>

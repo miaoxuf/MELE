@@ -1,0 +1,30 @@
+[Instance 1] K=2, N=190 | HV(mean over 10) = 0.771071 | 1-HV = 0.228929 | Time = 1047.484s
+[Instance 2] K=2, N=172 | HV(mean over 10) = 0.775957 | 1-HV = 0.224043 | Time = 639.729s
+
+[Instance 3] K=2, N=152 | HV(mean over 10) = 0.766958 | 1-HV = 0.233042 | Time = 707.320s
+[Instance 4] K=2, N=102 | HV(mean over 10) = 0.752089 | 1-HV = 0.247911 | Time = 392.224s
+[Instance 5] K=2, N=136 | HV(mean over 10) = 0.758989 | 1-HV = 0.241011 | Time = 554.978s
+[Instance 6] K=2, N=165 | HV(mean over 10) = 0.772599 | 1-HV = 0.227401 | Time = 956.429s
+[Instance 7] K=2, N=149 | HV(mean over 10) = 0.762157 | 1-HV = 0.237843 | Time = 988.929s
+[Instance 8] K=2, N=148 | HV(mean over 10) = 0.762514 | 1-HV = 0.237486 | Time = 612.567s
+[Instance 9] K=2, N=100 | HV(mean over 10) = 0.927267 | 1-HV = 0.072733 | Time = 313.666s
+[Instance 10] K=2, N=150 | HV(mean over 10) = 0.907835 | 1-HV = 0.092165 | Time = 497.530s
+[Instance 11] K=2, N=200 | HV(mean over 10) = 0.818603 | 1-HV = 0.181397 | Time = 70.545s
+[Instance 12] K=2, N=100 | HV(mean over 10) = 0.762282 | 1-HV = 0.237718 | Time = 326.363s
+[Instance 13] K=2, N=150 | HV(mean over 10) = 0.779254 | 1-HV = 0.220746 | Time = 567.149s
+[Instance 14] K=2, N=200 | HV(mean over 10) = 0.756806 | 1-HV = 0.243194 | Time = 256.201s
+[Instance 15] K=2, N=100 | HV(mean over 10) = 0.730009 | 1-HV = 0.269991 | Time = 326.820s
+[Instance 16] K=2, N=150 | HV(mean over 10) = 0.736398 | 1-HV = 0.263602 | Time = 616.269s
+[Instance 17] K=2, N=200 | HV(mean over 10) = 0.723719 | 1-HV = 0.276281 | Time = 310.782s
+[Instance 18] K=2, N=100 | HV(mean over 10) = 0.749015 | 1-HV = 0.250985 | Time = 328.492s
+[Instance 19] K=2, N=150 | HV(mean over 10) = 0.744347 | 1-HV = 0.255653 | Time = 605.096s
+[Instance 20] K=2, N=200 | HV(mean over 10) = 0.736376 | 1-HV = 0.263624 | Time = 379.996s
+
+=== FINAL TEST RESULTS ===
+Average Hypervolume (HV): 0.774712
+Average (1-HV): 0.225288
+Average solve time per instance: 524.928s
+Total test time: 19020.961s
+Tested on 20 instance(s)
+Outputs saved to: C:\Users\z2025043\Desktop\MMELA_update\outputs\motsp_test\20251006_125648
+0.2252877832

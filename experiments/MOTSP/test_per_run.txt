@@ -1,0 +1,249 @@
+Loaded next_generation from D:\Research\LLM_MOEA\MELE _simple _to_github\experiments\MOTSP_1\best\best_code.py
+Dataset: MOTSPTEST.pkl (20 instances, 10 repeats each)
+Evaluating on instance 1/20: K=2, N=190
+  Run 1: HV=0.787255, Time=5.41s
+  Run 2: HV=0.788865, Time=4.90s
+  Run 3: HV=0.788530, Time=5.03s
+  Run 4: HV=0.789852, Time=5.09s
+  Run 5: HV=0.790886, Time=5.04s
+  Run 6: HV=0.767784, Time=5.19s
+  Run 7: HV=0.785074, Time=5.17s
+  Run 8: HV=0.784514, Time=5.16s
+  Run 9: HV=0.778845, Time=5.11s
+  Run 10: HV=0.785142, Time=5.10s
+Instance 1 K=2, N=190 average HV: 0.784675 | 1-HV: 0.215325
+Evaluating on instance 2/20: K=2, N=172
+  Run 1: HV=0.784586, Time=4.77s
+  Run 2: HV=0.784504, Time=4.85s
+  Run 3: HV=0.783973, Time=4.68s
+  Run 4: HV=0.774454, Time=4.70s
+  Run 5: HV=0.778305, Time=4.56s
+  Run 6: HV=0.791327, Time=4.55s
+  Run 7: HV=0.784616, Time=4.55s
+  Run 8: HV=0.782213, Time=4.69s
+  Run 9: HV=0.755198, Time=4.53s
+  Run 10: HV=0.772325, Time=4.69s
+Instance 2 K=2, N=172 average HV: 0.779150 | 1-HV: 0.220850
+Evaluating on instance 3/20: K=2, N=152
+  Run 1: HV=0.789375, Time=4.09s
+  Run 2: HV=0.787692, Time=4.11s
+  Run 3: HV=0.791416, Time=4.09s
+  Run 4: HV=0.784796, Time=4.07s
+  Run 5: HV=0.764306, Time=4.07s
+  Run 6: HV=0.786234, Time=4.03s
+  Run 7: HV=0.789680, Time=4.14s
+  Run 8: HV=0.787595, Time=4.10s
+  Run 9: HV=0.786392, Time=4.14s
+  Run 10: HV=0.793605, Time=4.11s
+Instance 3 K=2, N=152 average HV: 0.786109 | 1-HV: 0.213891
+Evaluating on instance 4/20: K=2, N=102
+  Run 1: HV=0.780721, Time=3.15s
+  Run 2: HV=0.767835, Time=3.05s
+  Run 3: HV=0.756306, Time=3.04s
+  Run 4: HV=0.755539, Time=2.98s
+  Run 5: HV=0.709632, Time=3.04s
+  Run 6: HV=0.788354, Time=3.04s
+  Run 7: HV=0.780680, Time=3.01s
+  Run 8: HV=0.776391, Time=3.01s
+  Run 9: HV=0.781587, Time=3.01s
+  Run 10: HV=0.770049, Time=3.00s
+Instance 4 K=2, N=102 average HV: 0.766710 | 1-HV: 0.233290
+Evaluating on instance 5/20: K=2, N=136
+  Run 1: HV=0.769177, Time=3.90s
+  Run 2: HV=0.778720, Time=3.81s
+  Run 3: HV=0.778145, Time=3.80s
+  Run 4: HV=0.776430, Time=3.99s
+  Run 5: HV=0.776406, Time=3.81s
+  Run 6: HV=0.773348, Time=3.78s
+  Run 7: HV=0.775807, Time=3.79s
+  Run 8: HV=0.776137, Time=3.76s
+  Run 9: HV=0.780946, Time=3.74s
+  Run 10: HV=0.767166, Time=3.92s
+Instance 5 K=2, N=136 average HV: 0.775228 | 1-HV: 0.224772
+Evaluating on instance 6/20: K=2, N=165
+  Run 1: HV=0.763046, Time=4.57s
+  Run 2: HV=0.775611, Time=4.54s
+  Run 3: HV=0.764769, Time=4.37s
+  Run 4: HV=0.785376, Time=4.45s
+  Run 5: HV=0.786164, Time=4.51s
+  Run 6: HV=0.766548, Time=4.45s
+  Run 7: HV=0.788535, Time=4.47s
+  Run 8: HV=0.785461, Time=4.66s
+  Run 9: HV=0.769688, Time=4.56s
+  Run 10: HV=0.784518, Time=4.59s
+Instance 6 K=2, N=165 average HV: 0.776972 | 1-HV: 0.223028
+Evaluating on instance 7/20: K=2, N=149
+  Run 1: HV=0.763328, Time=4.14s
+  Run 2: HV=0.755682, Time=4.16s
+  Run 3: HV=0.780928, Time=4.07s
+  Run 4: HV=0.765994, Time=4.02s
+  Run 5: HV=0.786285, Time=3.99s
+  Run 6: HV=0.769430, Time=3.96s
+  Run 7: HV=0.787844, Time=3.97s
+  Run 8: HV=0.788984, Time=3.90s
+  Run 9: HV=0.774399, Time=4.05s
+  Run 10: HV=0.787176, Time=3.96s
+Instance 7 K=2, N=149 average HV: 0.776005 | 1-HV: 0.223995
+Evaluating on instance 8/20: K=2, N=148
+  Run 1: HV=0.778950, Time=4.01s
+  Run 2: HV=0.781656, Time=3.94s
+  Run 3: HV=0.772892, Time=3.93s
+  Run 4: HV=0.756593, Time=3.94s
+  Run 5: HV=0.778784, Time=4.05s
+  Run 6: HV=0.751984, Time=4.82s
+  Run 7: HV=0.759065, Time=4.24s
+  Run 8: HV=0.778633, Time=3.99s
+  Run 9: HV=0.749310, Time=4.00s
+  Run 10: HV=0.779795, Time=3.99s
+Instance 8 K=2, N=148 average HV: 0.768766 | 1-HV: 0.231234
+Evaluating on instance 9/20: K=2, N=100
+  Run 1: HV=0.880630, Time=2.89s
+  Run 2: HV=0.909938, Time=2.94s
+  Run 3: HV=0.859604, Time=2.88s
+  Run 4: HV=0.896277, Time=2.83s
+  Run 5: HV=0.860845, Time=2.81s
+  Run 6: HV=0.871813, Time=2.79s
+  Run 7: HV=0.813354, Time=3.19s
+  Run 8: HV=0.865240, Time=2.83s
+  Run 9: HV=0.858091, Time=2.85s
+  Run 10: HV=0.875041, Time=2.83s
+Instance 9 K=2, N=100 average HV: 0.869083 | 1-HV: 0.130917
+Evaluating on instance 10/20: K=2, N=150
+  Run 1: HV=0.908702, Time=4.06s
+  Run 2: HV=0.900793, Time=3.89s
+  Run 3: HV=0.869164, Time=3.90s
+  Run 4: HV=0.885874, Time=3.94s
+  Run 5: HV=0.870243, Time=4.18s
+  Run 6: HV=0.845245, Time=3.92s
+  Run 7: HV=0.868600, Time=3.94s
+  Run 8: HV=0.869081, Time=3.80s
+  Run 9: HV=0.901296, Time=3.82s
+  Run 10: HV=0.887143, Time=3.88s
+Instance 10 K=2, N=150 average HV: 0.880614 | 1-HV: 0.119386
+Evaluating on instance 11/20: K=2, N=200
+  Run 1: HV=0.920013, Time=5.27s
+  Run 2: HV=0.916603, Time=5.19s
+  Run 3: HV=0.915688, Time=5.02s
+  Run 4: HV=0.921343, Time=5.14s
+  Run 5: HV=0.914909, Time=5.09s
+  Run 6: HV=0.909847, Time=5.08s
+  Run 7: HV=0.919863, Time=5.13s
+  Run 8: HV=0.923731, Time=5.25s
+  Run 9: HV=0.927494, Time=5.19s
+  Run 10: HV=0.908644, Time=5.13s
+Instance 11 K=2, N=200 average HV: 0.917813 | 1-HV: 0.082187
+Evaluating on instance 12/20: K=2, N=100
+  Run 1: HV=0.758993, Time=2.84s
+  Run 2: HV=0.664508, Time=2.85s
+  Run 3: HV=0.740475, Time=2.84s
+  Run 4: HV=0.749264, Time=2.80s
+  Run 5: HV=0.785793, Time=2.75s
+  Run 6: HV=0.773386, Time=2.79s
+  Run 7: HV=0.704972, Time=2.81s
+  Run 8: HV=0.774911, Time=2.75s
+  Run 9: HV=0.721491, Time=2.75s
+  Run 10: HV=0.767491, Time=2.93s
+Instance 12 K=2, N=100 average HV: 0.744128 | 1-HV: 0.255872
+Evaluating on instance 13/20: K=2, N=150
+  Run 1: HV=0.759560, Time=4.12s
+  Run 2: HV=0.772093, Time=4.06s
+  Run 3: HV=0.795687, Time=4.00s
+  Run 4: HV=0.795873, Time=4.02s
+  Run 5: HV=0.760953, Time=3.95s
+  Run 6: HV=0.737974, Time=3.99s
+  Run 7: HV=0.776932, Time=3.94s
+  Run 8: HV=0.749139, Time=3.95s
+  Run 9: HV=0.787482, Time=4.03s
+  Run 10: HV=0.737746, Time=4.07s
+Instance 13 K=2, N=150 average HV: 0.767344 | 1-HV: 0.232656
+Evaluating on instance 14/20: K=2, N=200
+  Run 1: HV=0.806552, Time=5.24s
+  Run 2: HV=0.806367, Time=5.47s
+  Run 3: HV=0.797146, Time=4.99s
+  Run 4: HV=0.758862, Time=5.22s
+  Run 5: HV=0.804458, Time=5.22s
+  Run 6: HV=0.804149, Time=5.29s
+  Run 7: HV=0.792497, Time=5.15s
+  Run 8: HV=0.794995, Time=5.09s
+  Run 9: HV=0.794437, Time=5.21s
+  Run 10: HV=0.797766, Time=5.35s
+Instance 14 K=2, N=200 average HV: 0.795723 | 1-HV: 0.204277
+Evaluating on instance 15/20: K=2, N=100
+  Run 1: HV=0.712069, Time=3.09s
+  Run 2: HV=0.736909, Time=3.07s
+  Run 3: HV=0.756483, Time=2.90s
+  Run 4: HV=0.689877, Time=2.96s
+  Run 5: HV=0.749729, Time=3.15s
+  Run 6: HV=0.762712, Time=3.14s
+  Run 7: HV=0.744403, Time=2.95s
+  Run 8: HV=0.750800, Time=3.04s
+  Run 9: HV=0.764155, Time=3.01s
+  Run 10: HV=0.760622, Time=2.96s
+Instance 15 K=2, N=100 average HV: 0.742776 | 1-HV: 0.257224
+Evaluating on instance 16/20: K=2, N=150
+  Run 1: HV=0.743166, Time=4.38s
+  Run 2: HV=0.754336, Time=4.51s
+  Run 3: HV=0.750592, Time=4.46s
+  Run 4: HV=0.712002, Time=4.67s
+  Run 5: HV=0.756168, Time=4.72s
+  Run 6: HV=0.717049, Time=4.37s
+  Run 7: HV=0.718869, Time=4.39s
+  Run 8: HV=0.754196, Time=4.24s
+  Run 9: HV=0.722690, Time=4.40s
+  Run 10: HV=0.735382, Time=4.29s
+Instance 16 K=2, N=150 average HV: 0.736445 | 1-HV: 0.263555
+Evaluating on instance 17/20: K=2, N=200
+  Run 1: HV=0.732306, Time=5.38s
+  Run 2: HV=0.745784, Time=5.35s
+  Run 3: HV=0.752910, Time=6.03s
+  Run 4: HV=0.770321, Time=6.51s
+  Run 5: HV=0.742920, Time=6.29s
+  Run 6: HV=0.755618, Time=5.95s
+  Run 7: HV=0.731972, Time=5.94s
+  Run 8: HV=0.758377, Time=5.96s
+  Run 9: HV=0.757397, Time=5.84s
+  Run 10: HV=0.738374, Time=5.78s
+Instance 17 K=2, N=200 average HV: 0.748598 | 1-HV: 0.251402
+Evaluating on instance 18/20: K=2, N=100
+  Run 1: HV=0.768142, Time=3.16s
+  Run 2: HV=0.730975, Time=3.22s
+  Run 3: HV=0.763792, Time=3.22s
+  Run 4: HV=0.736482, Time=3.22s
+  Run 5: HV=0.729420, Time=3.17s
+  Run 6: HV=0.772753, Time=3.12s
+  Run 7: HV=0.780847, Time=3.15s
+  Run 8: HV=0.759039, Time=3.11s
+  Run 9: HV=0.764993, Time=3.22s
+  Run 10: HV=0.759672, Time=3.18s
+Instance 18 K=2, N=100 average HV: 0.756611 | 1-HV: 0.243389
+Evaluating on instance 19/20: K=2, N=150
+  Run 1: HV=0.755283, Time=4.55s
+  Run 2: HV=0.752601, Time=4.61s
+  Run 3: HV=0.749879, Time=4.50s
+  Run 4: HV=0.735553, Time=4.45s
+  Run 5: HV=0.748142, Time=4.50s
+  Run 6: HV=0.725541, Time=4.43s
+  Run 7: HV=0.718440, Time=4.45s
+  Run 8: HV=0.759154, Time=4.39s
+  Run 9: HV=0.736215, Time=4.40s
+  Run 10: HV=0.755106, Time=5.11s
+Instance 19 K=2, N=150 average HV: 0.743591 | 1-HV: 0.256409
+Evaluating on instance 20/20: K=2, N=200
+  Run 1: HV=0.736428, Time=6.30s
+  Run 2: HV=0.745133, Time=5.43s
+  Run 3: HV=0.760470, Time=5.52s
+  Run 4: HV=0.752355, Time=5.46s
+  Run 5: HV=0.762682, Time=5.57s
+  Run 6: HV=0.754418, Time=5.34s
+  Run 7: HV=0.748114, Time=5.52s
+  Run 8: HV=0.754623, Time=5.51s
+  Run 9: HV=0.746295, Time=5.41s
+  Run 10: HV=0.730192, Time=5.39s
+Instance 20 K=2, N=200 average HV: 0.749071 | 1-HV: 0.250929
+
+=== FINAL TEST RESULTS ===
+Average Hypervolume (HV): 0.783271
+Average (1-HV): 0.216729
+Total test time: 840.25s
+Tested on 20 instance(s)
+0.2167293353025318

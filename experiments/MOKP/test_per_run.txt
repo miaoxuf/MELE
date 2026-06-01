@@ -1,0 +1,243 @@
+Loaded next_generation from D:\Research\LLM_MOEA\MELE _simple _to_github\experiments\MOKP_3\best\best_code.py
+Dataset: MOKPTEST.pkl (20 instances, 10 repeats each)
+Evaluating on instance 1/20: inst_0
+  Run 1: HV=0.003129, Gens=200
+  Run 2: HV=0.003129, Gens=200
+  Run 3: HV=0.000549, Gens=200
+  Run 4: HV=0.003129, Gens=200
+  Run 5: HV=0.003129, Gens=200
+  Run 6: HV=0.003129, Gens=200
+  Run 7: HV=0.003148, Gens=200
+  Run 8: HV=0.003129, Gens=200
+  Run 9: HV=0.003129, Gens=200
+  Run 10: HV=0.003129, Gens=200
+Instance inst_0 average HV: 0.002873 (10/10 valid runs)
+Evaluating on instance 2/20: inst_1
+  Run 1: HV=0.001118, Gens=200
+  Run 2: HV=0.000941, Gens=200
+  Run 3: HV=0.000941, Gens=200
+  Run 4: HV=0.000941, Gens=200
+  Run 5: HV=0.000941, Gens=200
+  Run 6: HV=0.000941, Gens=200
+  Run 7: HV=0.000941, Gens=200
+  Run 8: HV=0.000941, Gens=200
+  Run 9: HV=0.000941, Gens=200
+  Run 10: HV=0.000941, Gens=200
+Instance inst_1 average HV: 0.000959 (10/10 valid runs)
+Evaluating on instance 3/20: inst_2
+  Run 1: HV=0.000663, Gens=200
+  Run 2: HV=0.000204, Gens=200
+  Run 3: HV=0.000663, Gens=200
+  Run 4: HV=0.001058, Gens=200
+  Run 5: HV=0.000663, Gens=200
+  Run 6: HV=0.001058, Gens=200
+  Run 7: HV=0.000663, Gens=200
+  Run 8: HV=0.000919, Gens=200
+  Run 9: HV=0.001058, Gens=200
+  Run 10: HV=0.001058, Gens=200
+Instance inst_2 average HV: 0.000801 (10/10 valid runs)
+Evaluating on instance 4/20: inst_3
+  Run 1: HV=0.001045, Gens=200
+  Run 2: HV=0.001045, Gens=200
+  Run 3: HV=0.001045, Gens=200
+  Run 4: HV=0.001045, Gens=200
+  Run 5: HV=0.001045, Gens=200
+  Run 6: HV=0.001045, Gens=200
+  Run 7: HV=0.001045, Gens=200
+  Run 8: HV=0.001045, Gens=200
+  Run 9: HV=0.001045, Gens=200
+  Run 10: HV=0.001045, Gens=200
+Instance inst_3 average HV: 0.001045 (10/10 valid runs)
+Evaluating on instance 5/20: inst_4
+  Run 1: HV=0.003010, Gens=200
+  Run 2: HV=0.001259, Gens=200
+  Run 3: HV=0.001259, Gens=200
+  Run 4: HV=0.004152, Gens=200
+  Run 5: HV=0.001259, Gens=200
+  Run 6: HV=0.001259, Gens=200
+  Run 7: HV=0.004152, Gens=200
+  Run 8: HV=0.001259, Gens=200
+  Run 9: HV=0.001259, Gens=200
+  Run 10: HV=0.003010, Gens=200
+Instance inst_4 average HV: 0.002188 (10/10 valid runs)
+Evaluating on instance 6/20: inst_5
+  Run 1: HV=0.000000, Gens=200
+  Run 2: HV=0.000000, Gens=200
+  Run 3: HV=0.000000, Gens=200
+  Run 4: HV=0.000000, Gens=200
+  Run 5: HV=0.000000, Gens=200
+  Run 6: HV=0.000000, Gens=200
+  Run 7: HV=0.000000, Gens=200
+  Run 8: HV=0.000000, Gens=200
+  Run 9: HV=0.000000, Gens=200
+  Run 10: HV=0.000000, Gens=200
+Instance inst_5 average HV: 0.000000 (0/10 valid runs)
+Evaluating on instance 7/20: inst_6
+  Run 1: HV=0.000272, Gens=200
+  Run 2: HV=0.000272, Gens=200
+  Run 3: HV=0.000272, Gens=200
+  Run 4: HV=0.000272, Gens=200
+  Run 5: HV=0.000272, Gens=200
+  Run 6: HV=0.000272, Gens=200
+  Run 7: HV=0.000272, Gens=200
+  Run 8: HV=0.000272, Gens=200
+  Run 9: HV=0.000272, Gens=200
+  Run 10: HV=0.000272, Gens=200
+Instance inst_6 average HV: 0.000272 (10/10 valid runs)
+Evaluating on instance 8/20: inst_7
+  Run 1: HV=0.001706, Gens=200
+  Run 2: HV=0.000729, Gens=200
+  Run 3: HV=0.001367, Gens=200
+  Run 4: HV=0.001112, Gens=200
+  Run 5: HV=0.000933, Gens=200
+  Run 6: HV=0.000729, Gens=200
+  Run 7: HV=0.004661, Gens=200
+  Run 8: HV=0.000729, Gens=200
+  Run 9: HV=0.000729, Gens=200
+  Run 10: HV=0.000729, Gens=200
+Instance inst_7 average HV: 0.001343 (10/10 valid runs)
+Evaluating on instance 9/20: inst_8
+  Run 1: HV=0.000856, Gens=200
+  Run 2: HV=0.000856, Gens=200
+  Run 3: HV=0.001121, Gens=200
+  Run 4: HV=0.000856, Gens=200
+  Run 5: HV=0.000856, Gens=200
+  Run 6: HV=0.001121, Gens=200
+  Run 7: HV=0.001121, Gens=200
+  Run 8: HV=0.001121, Gens=200
+  Run 9: HV=0.000856, Gens=200
+  Run 10: HV=0.000856, Gens=200
+Instance inst_8 average HV: 0.000962 (10/10 valid runs)
+Evaluating on instance 10/20: inst_9
+  Run 1: HV=0.000000, Gens=200
+  Run 2: HV=0.000000, Gens=200
+  Run 3: HV=0.000000, Gens=200
+  Run 4: HV=0.000000, Gens=200
+  Run 5: HV=0.000000, Gens=200
+  Run 6: HV=0.000000, Gens=200
+  Run 7: HV=0.000000, Gens=200
+  Run 8: HV=0.000000, Gens=200
+  Run 9: HV=0.000000, Gens=200
+  Run 10: HV=0.000000, Gens=200
+Instance inst_9 average HV: 0.000000 (0/10 valid runs)
+Evaluating on instance 11/20: inst_10
+  Run 1: HV=0.002160, Gens=200
+  Run 2: HV=0.002160, Gens=200
+  Run 3: HV=0.001199, Gens=200
+  Run 4: HV=0.002160, Gens=200
+  Run 5: HV=0.003760, Gens=200
+  Run 6: HV=0.002160, Gens=200
+  Run 7: HV=0.005477, Gens=200
+  Run 8: HV=0.000000, Gens=200
+  Run 9: HV=0.005090, Gens=200
+  Run 10: HV=0.003353, Gens=200
+Instance inst_10 average HV: 0.002752 (9/10 valid runs)
+Evaluating on instance 12/20: inst_11
+  Run 1: HV=0.000831, Gens=200
+  Run 2: HV=0.000831, Gens=200
+  Run 3: HV=0.000831, Gens=200
+  Run 4: HV=0.001566, Gens=200
+  Run 5: HV=0.000831, Gens=200
+  Run 6: HV=0.000831, Gens=200
+  Run 7: HV=0.000831, Gens=200
+  Run 8: HV=0.001566, Gens=200
+  Run 9: HV=0.000831, Gens=200
+  Run 10: HV=0.000831, Gens=200
+Instance inst_11 average HV: 0.000978 (10/10 valid runs)
+Evaluating on instance 13/20: inst_12
+  Run 1: HV=0.000308, Gens=200
+  Run 2: HV=0.000308, Gens=200
+  Run 3: HV=0.000308, Gens=200
+  Run 4: HV=0.000308, Gens=200
+  Run 5: HV=0.000308, Gens=200
+  Run 6: HV=0.000308, Gens=200
+  Run 7: HV=0.000308, Gens=200
+  Run 8: HV=0.000308, Gens=200
+  Run 9: HV=0.000308, Gens=200
+  Run 10: HV=0.000308, Gens=200
+Instance inst_12 average HV: 0.000308 (10/10 valid runs)
+Evaluating on instance 14/20: inst_13
+  Run 1: HV=0.000976, Gens=200
+  Run 2: HV=0.002280, Gens=200
+  Run 3: HV=0.001217, Gens=200
+  Run 4: HV=0.001567, Gens=200
+  Run 5: HV=0.002200, Gens=200
+  Run 6: HV=0.001467, Gens=200
+  Run 7: HV=0.001502, Gens=200
+  Run 8: HV=0.000649, Gens=200
+  Run 9: HV=0.000749, Gens=200
+  Run 10: HV=0.000800, Gens=200
+Instance inst_13 average HV: 0.001341 (10/10 valid runs)
+Evaluating on instance 15/20: inst_14
+  Run 1: HV=0.000257, Gens=200
+  Run 2: HV=0.000257, Gens=200
+  Run 3: HV=0.000257, Gens=200
+  Run 4: HV=0.000257, Gens=200
+  Run 5: HV=0.000257, Gens=200
+  Run 6: HV=0.000257, Gens=200
+  Run 7: HV=0.000257, Gens=200
+  Run 8: HV=0.000257, Gens=200
+  Run 9: HV=0.000257, Gens=200
+  Run 10: HV=0.000257, Gens=200
+Instance inst_14 average HV: 0.000257 (10/10 valid runs)
+Evaluating on instance 16/20: inst_15
+  Run 1: HV=0.001117, Gens=200
+  Run 2: HV=0.001117, Gens=200
+  Run 3: HV=0.001208, Gens=200
+  Run 4: HV=0.001117, Gens=200
+  Run 5: HV=0.001117, Gens=200
+  Run 6: HV=0.001208, Gens=200
+  Run 7: HV=0.001117, Gens=200
+  Run 8: HV=0.001117, Gens=200
+  Run 9: HV=0.001117, Gens=200
+  Run 10: HV=0.001117, Gens=200
+Instance inst_15 average HV: 0.001135 (10/10 valid runs)
+Evaluating on instance 17/20: inst_16
+  Run 1: HV=0.001109, Gens=200
+  Run 2: HV=0.001109, Gens=200
+  Run 3: HV=0.001109, Gens=200
+  Run 4: HV=0.001109, Gens=200
+  Run 5: HV=0.001109, Gens=200
+  Run 6: HV=0.001109, Gens=200
+  Run 7: HV=0.001109, Gens=200
+  Run 8: HV=0.001109, Gens=200
+  Run 9: HV=0.001109, Gens=200
+  Run 10: HV=0.001109, Gens=200
+Instance inst_16 average HV: 0.001109 (10/10 valid runs)
+Evaluating on instance 18/20: inst_17
+  Run 1: HV=0.005378, Gens=200
+  Run 2: HV=0.005139, Gens=200
+  Run 3: HV=0.005139, Gens=200
+  Run 4: HV=0.005139, Gens=200
+  Run 5: HV=0.006475, Gens=200
+  Run 6: HV=0.008078, Gens=200
+  Run 7: HV=0.005139, Gens=200
+  Run 8: HV=0.005139, Gens=200
+  Run 9: HV=0.006475, Gens=200
+  Run 10: HV=0.005139, Gens=200
+Instance inst_17 average HV: 0.005724 (10/10 valid runs)
+Evaluating on instance 19/20: inst_18
+  Run 1: HV=0.000156, Gens=200
+  Run 2: HV=0.000357, Gens=200
+  Run 3: HV=0.000357, Gens=200
+  Run 4: HV=0.000357, Gens=200
+  Run 5: HV=0.000254, Gens=200
+  Run 6: HV=0.000290, Gens=200
+  Run 7: HV=0.000357, Gens=200
+  Run 8: HV=0.000249, Gens=200
+  Run 9: HV=0.000241, Gens=200
+  Run 10: HV=0.000249, Gens=200
+Instance inst_18 average HV: 0.000287 (10/10 valid runs)
+Evaluating on instance 20/20: inst_19
+  Run 1: HV=0.000896, Gens=200
+  Run 2: HV=0.001366, Gens=200
+  Run 3: HV=0.001325, Gens=200
+  Run 4: HV=0.000896, Gens=200
+  Run 5: HV=0.000459, Gens=200
+  Run 6: HV=0.000896, Gens=200
+  Run 7: HV=0.000459, Gens=200
+  Run 8: HV=0.000896, Gens=200
+  Run 9: HV=0.001325, Gens=200
+  Run 10: HV=0.001325, Gens=200
+Instance inst_19 average HV: 0.000984 (10/10 valid runs)
+0.0012657753923331384

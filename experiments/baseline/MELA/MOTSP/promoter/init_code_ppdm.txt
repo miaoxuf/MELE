@@ -1,0 +1,77 @@
+def next_generation(pop, network, rng):
+    import numpy as np
+    
+    """
+    PPDM生产决策双目标优化初始算法
+    目标1: 经济效益最大化 (最小化成本)
+    目标2: 质量风险最小化 (最小化终端不合格概率)
+    """
+    
+    if not pop:
+        return []
+    
+    # 获取网络和决策变量信息
+    from ppdm import PPDMEvaluator, DecisionVariables
+    
+    evaluator = PPDMEvaluator(network)
+    decision_vars = DecisionVariables(network)
+    n_vars = decision_vars.total_variables
+    pop_size = len(pop)
+    
+    # 评估当前种群
+    objectives = []
+    for individual in pop:
+        obj = evaluator.evaluate(individual)
+        objectives.append(obj)
+    objectives = np.array(objectives)
+    
+    # 简单的二进制遗传算法实现
+    def tournament_selection(pop, objectives, tournament_size=3):
+        """锦标赛选择"""
+        selected = []
+        for _ in range(2):  # 选择两个父代
+            tournament_indices = rng.choice(len(pop), tournament_size, replace=False)
+            
+            # 多目标比较：优先经济效益，其次质量风险
+            best_idx = tournament_indices[0]
+            for idx in tournament_indices[1:]:
+                if objectives[idx][0] < objectives[best_idx][0]:
+                    best_idx = idx
+                elif objectives[idx][0] == objectives[best_idx][0] and objectives[idx][1] < objectives[best_idx][1]:
+                    best_idx = idx
+            
+            selected.append(pop[best_idx].copy())
+        return selected
+    
+    def uniform_crossover(parent1, parent2, crossover_rate=0.5):
+        """均匀交叉"""
+        child = parent1.copy()
+        for i in range(len(child)):
+            if rng.random() < crossover_rate:
+                child[i] = parent2[i]
+        return child
+    
+    def bit_flip_mutation(individual, mutation_rate=0.1):
+        """位翻转变异"""
+        child = individual.copy()
+        for i in range(len(child)):
+            if rng.random() < mutation_rate:
+                child[i] = 1 - child[i]
+        return child
+    
+    # 生成新种群
+    new_pop = []
+    
+    # 精英保留：保留最好的个体
+    if objectives.size > 0:
+        best_economic_idx = np.argmin(objectives[:, 0])
+        new_pop.append(pop[best_economic_idx].copy())
+    
+    # 通过选择、交叉、变异生成剩余个体
+    while len(new_pop) < pop_size:
+        parents = tournament_selection(pop, objectives)
+        child = uniform_crossover(parents[0], parents[1])
+        child = bit_flip_mutation(child)
+        new_pop.append(child)
+    
+    return new_pop[:pop_size]

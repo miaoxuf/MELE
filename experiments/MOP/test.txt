@@ -1,0 +1,158 @@
+Loaded next_generation from G:\MMELA_old\best\best_code.py
+Evaluating on problem 1/13: zdt1
+  Run 1: IGD=0.004196, Gens=200
+  Run 2: IGD=0.004150, Gens=200
+  Run 3: IGD=0.004126, Gens=200
+  Run 4: IGD=0.004458, Gens=200
+  Run 5: IGD=0.004538, Gens=200
+  Run 6: IGD=0.004166, Gens=200
+  Run 7: IGD=0.004638, Gens=200
+  Run 8: IGD=0.004110, Gens=200
+  Run 9: IGD=0.004170, Gens=200
+  Run 10: IGD=0.004163, Gens=200
+Problem zdt1 average IGD: 0.004271 (10/10 valid runs)
+Evaluating on problem 2/13: zdt2
+  Run 1: IGD=0.004488, Gens=200
+  Run 2: IGD=0.003816, Gens=200
+  Run 3: IGD=0.004530, Gens=200
+  Run 4: IGD=0.004974, Gens=200
+  Run 5: IGD=0.004363, Gens=200
+  Run 6: IGD=0.004693, Gens=200
+  Run 7: IGD=0.004527, Gens=200
+  Run 8: IGD=0.004321, Gens=200
+  Run 9: IGD=0.004329, Gens=200
+  Run 10: IGD=0.004479, Gens=200
+Problem zdt2 average IGD: 0.004452 (10/10 valid runs)
+Evaluating on problem 3/13: zdt3
+  Run 1: IGD=0.005864, Gens=200
+  Run 2: IGD=0.005587, Gens=200
+  Run 3: IGD=0.005382, Gens=200
+  Run 4: IGD=0.005268, Gens=200
+  Run 5: IGD=0.005284, Gens=200
+  Run 6: IGD=0.005219, Gens=200
+  Run 7: IGD=0.006533, Gens=200
+  Run 8: IGD=0.005674, Gens=200
+  Run 9: IGD=0.005430, Gens=200
+  Run 10: IGD=0.005235, Gens=200
+Problem zdt3 average IGD: 0.005548 (10/10 valid runs)
+Evaluating on problem 4/13: zdt4
+  Run 1: IGD=0.004129, Gens=200
+  Run 2: IGD=0.004128, Gens=200
+  Run 3: IGD=0.003927, Gens=200
+  Run 4: IGD=0.004086, Gens=200
+  Run 5: IGD=0.003971, Gens=200
+  Run 6: IGD=0.004374, Gens=200
+  Run 7: IGD=0.004364, Gens=200
+  Run 8: IGD=0.004700, Gens=200
+  Run 9: IGD=0.003936, Gens=200
+  Run 10: IGD=0.004089, Gens=200
+Problem zdt4 average IGD: 0.004171 (10/10 valid runs)
+Evaluating on problem 5/13: zdt5
+  Run 1: IGD=0.051172, Gens=200
+  Run 2: IGD=0.057606, Gens=200
+  Run 3: IGD=0.052970, Gens=200
+  Run 4: IGD=0.064750, Gens=200
+  Run 5: IGD=0.055661, Gens=200
+  Run 6: IGD=0.057951, Gens=200
+  Run 7: IGD=0.064027, Gens=200
+  Run 8: IGD=0.057084, Gens=200
+  Run 9: IGD=0.060703, Gens=200
+  Run 10: IGD=0.053201, Gens=200
+Problem zdt5 average IGD: 0.057512 (10/10 valid runs)
+Evaluating on problem 6/13: zdt6
+  Run 1: IGD=0.003857, Gens=200
+  Run 2: IGD=0.004093, Gens=200
+  Run 3: IGD=0.003786, Gens=200
+  Run 4: IGD=0.003723, Gens=200
+  Run 5: IGD=0.003690, Gens=200
+  Run 6: IGD=0.003660, Gens=200
+  Run 7: IGD=0.004254, Gens=200
+  Run 8: IGD=0.004033, Gens=200
+  Run 9: IGD=0.003312, Gens=200
+  Run 10: IGD=0.004287, Gens=200
+Problem zdt6 average IGD: 0.003870 (10/10 valid runs)
+Evaluating on problem 7/13: dtlz1
+  Run 1: IGD=0.047659, Gens=200
+  Run 2: IGD=0.047976, Gens=200
+  Run 3: IGD=0.141540, Gens=200
+  Run 4: IGD=0.033831, Gens=200
+  Run 5: IGD=0.060258, Gens=200
+  Run 6: IGD=0.802402, Gens=200
+  Run 7: IGD=1.060583, Gens=200
+  Run 8: IGD=1.180661, Gens=200
+  Run 9: IGD=13.382286, Gens=200
+  Run 10: IGD=0.215178, Gens=200
+Problem dtlz1 average IGD: 1.697237 (10/10 valid runs)
+Evaluating on problem 8/13: dtlz2
+  Run 1: IGD=0.105723, Gens=200
+  Run 2: IGD=0.097666, Gens=200
+  Run 3: IGD=0.100264, Gens=200
+  Run 4: IGD=0.107448, Gens=200
+  Run 5: IGD=0.095940, Gens=200
+  Run 6: IGD=0.090986, Gens=200
+  Run 7: IGD=0.094635, Gens=200
+  Run 8: IGD=0.104922, Gens=200
+  Run 9: IGD=0.108869, Gens=200
+  Run 10: IGD=0.089282, Gens=200
+Problem dtlz2 average IGD: 0.099573 (10/10 valid runs)
+Evaluating on problem 9/13: dtlz3
+  Run 1: IGD=0.504415, Gens=200
+  Run 2: IGD=0.212575, Gens=200
+  Run 3: IGD=0.461897, Gens=200
+  Run 4: IGD=0.180044, Gens=200
+  Run 5: IGD=0.202402, Gens=200
+  Run 6: IGD=0.464028, Gens=200
+  Run 7: IGD=0.278938, Gens=200
+  Run 8: IGD=0.595245, Gens=200
+  Run 9: IGD=0.166928, Gens=200
+  Run 10: IGD=0.308373, Gens=200
+Problem dtlz3 average IGD: 0.337485 (10/10 valid runs)
+Evaluating on problem 10/13: dtlz4
+  Run 1: IGD=0.104554, Gens=200
+  Run 2: IGD=0.106750, Gens=200
+  Run 3: IGD=0.104420, Gens=200
+  Run 4: IGD=0.107848, Gens=200
+  Run 5: IGD=0.097957, Gens=200
+  Run 6: IGD=0.089412, Gens=200
+  Run 7: IGD=0.122423, Gens=200
+  Run 8: IGD=0.153500, Gens=200
+  Run 9: IGD=0.100728, Gens=200
+  Run 10: IGD=0.149011, Gens=200
+Problem dtlz4 average IGD: 0.113660 (10/10 valid runs)
+Evaluating on problem 11/13: dtlz5
+  Run 1: IGD=0.007779, Gens=200
+  Run 2: IGD=0.006995, Gens=200
+  Run 3: IGD=0.008322, Gens=200
+  Run 4: IGD=0.008313, Gens=200
+  Run 5: IGD=0.007075, Gens=200
+  Run 6: IGD=0.007262, Gens=200
+  Run 7: IGD=0.007604, Gens=200
+  Run 8: IGD=0.010514, Gens=200
+  Run 9: IGD=0.008664, Gens=200
+  Run 10: IGD=0.005840, Gens=200
+Problem dtlz5 average IGD: 0.007837 (10/10 valid runs)
+Evaluating on problem 12/13: dtlz6
+  Run 1: IGD=0.004575, Gens=200
+  Run 2: IGD=0.004529, Gens=200
+  Run 3: IGD=0.004612, Gens=200
+  Run 4: IGD=0.004675, Gens=200
+  Run 5: IGD=0.004767, Gens=200
+  Run 6: IGD=0.004995, Gens=200
+  Run 7: IGD=0.004609, Gens=200
+  Run 8: IGD=0.004276, Gens=200
+  Run 9: IGD=0.005075, Gens=200
+  Run 10: IGD=0.004689, Gens=200
+Problem dtlz6 average IGD: 0.004680 (10/10 valid runs)
+Evaluating on problem 13/13: dtlz7
+  Run 1: IGD=0.076722, Gens=200
+  Run 2: IGD=0.081682, Gens=200
+  Run 3: IGD=0.102404, Gens=200
+  Run 4: IGD=0.083902, Gens=200
+  Run 5: IGD=0.079787, Gens=200
+  Run 6: IGD=0.076776, Gens=200
+  Run 7: IGD=0.078651, Gens=200
+  Run 8: IGD=0.090939, Gens=200
+  Run 9: IGD=0.075288, Gens=200
+  Run 10: IGD=0.080909, Gens=200
+Problem dtlz7 average IGD: 0.082706 (10/10 valid runs)
+0.18638478208806786

@@ -1,0 +1,24 @@
+# You MUST return ONLY one XML block in your final answer:
+
+# <next_generation>
+#   import numpy as np
+#
+#   def next_generation(pop, dist_mats, rng):
+#       """
+#       Build a new population for THIS multi-objective problem.
+#       INPUT:
+#         - pop: list of P solutions (encoding per Problem Analysis).
+#         - dist_mats: evaluation context defined in the Problem Code above
+#           (e.g., distance matrices, coefficients, constraint data, or callable evaluators).
+#         - rng: provided random generator; DO NOT create new RNGs or seeds.
+#       OUTPUT:
+#         - new_pop: list of P feasible solutions (same encoding as pop).
+
+# </next_generation>
+#
+# HARD RULES (do not violate):
+# - Return EXACTLY one XML block as shown above.
+# - Keep function names/signatures EXACTLY as written.
+# - REQUIRED: Exactly 1 function: next_generation
+
+

@@ -1,0 +1,29 @@
+[Instance 1] K=2, N=190 | HV(mean over 10) = 0.784675 | 1-HV = 0.215325 | Time = 4.797s
+[Instance 2] K=2, N=172 | HV(mean over 10) = 0.779150 | 1-HV = 0.220850 | Time = 4.697s
+[Instance 3] K=2, N=152 | HV(mean over 10) = 0.786109 | 1-HV = 0.213891 | Time = 3.841s
+[Instance 4] K=2, N=102 | HV(mean over 10) = 0.766710 | 1-HV = 0.233290 | Time = 2.852s
+[Instance 5] K=2, N=136 | HV(mean over 10) = 0.775228 | 1-HV = 0.224772 | Time = 3.588s
+[Instance 6] K=2, N=165 | HV(mean over 10) = 0.776972 | 1-HV = 0.223028 | Time = 4.257s
+[Instance 7] K=2, N=149 | HV(mean over 10) = 0.776005 | 1-HV = 0.223995 | Time = 3.878s
+[Instance 8] K=2, N=148 | HV(mean over 10) = 0.768766 | 1-HV = 0.231234 | Time = 3.866s
+[Instance 9] K=2, N=100 | HV(mean over 10) = 0.869083 | 1-HV = 0.130917 | Time = 2.761s
+[Instance 10] K=2, N=150 | HV(mean over 10) = 0.880614 | 1-HV = 0.119386 | Time = 3.865s
+[Instance 11] K=2, N=200 | HV(mean over 10) = 0.917813 | 1-HV = 0.082187 | Time = 5.139s
+[Instance 12] K=2, N=100 | HV(mean over 10) = 0.744128 | 1-HV = 0.255872 | Time = 2.789s
+[Instance 13] K=2, N=150 | HV(mean over 10) = 0.767344 | 1-HV = 0.232656 | Time = 3.964s
+[Instance 14] K=2, N=200 | HV(mean over 10) = 0.795723 | 1-HV = 0.204277 | Time = 5.255s
+[Instance 15] K=2, N=100 | HV(mean over 10) = 0.742776 | 1-HV = 0.257224 | Time = 2.761s
+[Instance 16] K=2, N=150 | HV(mean over 10) = 0.736445 | 1-HV = 0.263555 | Time = 4.018s
+[Instance 17] K=2, N=200 | HV(mean over 10) = 0.748598 | 1-HV = 0.251402 | Time = 5.513s
+[Instance 18] K=2, N=100 | HV(mean over 10) = 0.756611 | 1-HV = 0.243389 | Time = 2.644s
+[Instance 19] K=2, N=150 | HV(mean over 10) = 0.743591 | 1-HV = 0.256409 | Time = 3.801s
+[Instance 20] K=2, N=200 | HV(mean over 10) = 0.749071 | 1-HV = 0.250929 | Time = 5.440s
+
+=== FINAL TEST RESULTS ===
+Average Hypervolume (HV): 0.783271
+Average (1-HV): 0.216729
+Average solve time per instance: 3.986s
+Total test time: 158.830s
+Tested on 20 instance(s)
+Outputs saved to: <old_project>\
+0.2167293353
