@@ -2,7 +2,7 @@
 
 MELE is an LLM-driven evolutionary search framework. An LLM proposes Python
 implementations of a `next_generation(...)` operator for multi-objective
-optimization; each candidate is scored by running a problem-specific
+optimization. Each candidate is scored by running a problem-specific
 evaluator in a subprocess. Three problems are supported: MOP (continuous
 benchmarks via pymoo), MOKP (multi-objective knapsack), and MOTSP
 (multi-objective travelling salesman).
