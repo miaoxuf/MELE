@@ -1,0 +1,5 @@
+problem_name: MOKP
+problem_type: Multi objective optimization
+obj_type: min
+metric: 1-HV
+func_name: next_generation

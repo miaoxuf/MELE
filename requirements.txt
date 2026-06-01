@@ -1,0 +1,6 @@
+numpy
+pymoo
+hydra-core
+omegaconf
+openai
+matplotlib

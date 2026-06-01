@@ -1,0 +1,7 @@
+_target_: utils.llm_client.azure.AzureOpenAIClient
+
+model: "azure-openai"
+temperature: 1.0
+endpoint: ${oc.env:AZURE_ENDPOINT,null}
+deployment: ${oc.env:AZURE_DEPLOYMENT,null}
+api_key: ${oc.env:AZURE_API_KEY,null}

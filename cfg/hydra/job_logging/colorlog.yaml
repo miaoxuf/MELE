@@ -1,0 +1,13 @@
+# cfg/hydra/hydra_logging/colorlog.yaml
+version: 1
+formatters:
+  color:
+    (): colorlog.ColoredFormatter
+    format: "[HYDRA] %(message)s"
+handlers:
+  console:
+    class: logging.StreamHandler
+    formatter: color
+root:
+  level: INFO
+  handlers: [console]

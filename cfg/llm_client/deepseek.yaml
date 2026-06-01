@@ -1,0 +1,6 @@
+_target_: utils.llm_client.openai.OpenAIClient
+
+model: deepseek-v3
+temperature: 1.0
+api_key: "XXX"
+base_url: https://api.deepseek.com/v1

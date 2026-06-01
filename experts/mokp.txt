@@ -1,0 +1,123 @@
+<next_generation>
+import numpy as np
+
+def next_generation(pops, W, C, V, POP_SIZE, N_P):
+    """
+    Baseline greedy algorithm for MOKP.
+    Strategy: value-density greedy selection with random perturbation.
+    """
+
+    def greedy_solution(obj_idx, noise_factor=0.1):
+        """
+        Build a greedy solution for a specific objective.
+        obj_idx: index of the objective to optimize.
+        noise_factor: random perturbation factor.
+        """
+        # value density for this objective
+        density = V[:, obj_idx] / (W + 1e-8)
+
+        # add random noise to avoid full determinism
+        noise = np.random.uniform(-noise_factor, noise_factor, size=N_P)
+        noisy_density = density * (1 + noise)
+
+        # sort by value density
+        sorted_items = np.argsort(noisy_density)[::-1]
+
+        # greedy selection
+        solution = np.zeros(N_P, dtype=np.int32)
+        remaining_capacity = C
+
+        for item in sorted_items:
+            if W[item] <= remaining_capacity:
+                solution[item] = 1
+                remaining_capacity -= W[item]
+
+        return solution
+
+    def mixed_greedy_solution():
+        """
+        Greedy solution over mixed objectives.
+        """
+        # average value density across all objectives
+        if V.shape[1] > 1:
+            avg_density = V.mean(axis=1) / (W + 1e-8)
+        else:
+            avg_density = V[:, 0] / (W + 1e-8)
+
+        # add random perturbation
+        noise = np.random.uniform(0.8, 1.2, size=N_P)
+        noisy_density = avg_density * noise
+
+        sorted_items = np.argsort(noisy_density)[::-1]
+
+        solution = np.zeros(N_P, dtype=np.int32)
+        remaining_capacity = C
+
+        for item in sorted_items:
+            if W[item] <= remaining_capacity:
+                solution[item] = 1
+                remaining_capacity -= W[item]
+
+        return solution
+
+    def random_greedy_solution():
+        """
+        Random greedy solution with a randomized starting point.
+        """
+        # shuffle item order, then greedy by value density
+        if V.shape[1] > 1:
+            # pick a random objective or use mixed objectives
+            if np.random.random() < 0.5:
+                obj_idx = np.random.randint(V.shape[1])
+                density = V[:, obj_idx] / (W + 1e-8)
+            else:
+                density = V.mean(axis=1) / (W + 1e-8)
+        else:
+            density = V[:, 0] / (W + 1e-8)
+
+        # large random perturbation
+        noise = np.random.uniform(0.5, 1.5, size=N_P)
+        noisy_density = density * noise
+
+        sorted_items = np.argsort(noisy_density)[::-1]
+
+        solution = np.zeros(N_P, dtype=np.int32)
+        remaining_capacity = C
+
+        for item in sorted_items:
+            if W[item] <= remaining_capacity:
+                solution[item] = 1
+                remaining_capacity -= W[item]
+
+        return solution
+
+    # build the new population
+    new_pop = []
+    K = V.shape[1]  # number of objectives
+
+    for i in range(POP_SIZE):
+        if K == 1:
+            # single-objective case
+            if i < POP_SIZE // 2:
+                solution = greedy_solution(0, noise_factor=0.05)
+            else:
+                solution = random_greedy_solution()
+        else:
+            # multi-objective: some solutions per objective, rest from mixed strategy
+            solutions_per_obj = POP_SIZE // (K + 2)  # +2 reserves room for mixed and random strategies
+
+            if i < K * solutions_per_obj:
+                # generate a solution for a specific objective
+                obj_idx = i // solutions_per_obj
+                solution = greedy_solution(obj_idx, noise_factor=0.1)
+            elif i < K * solutions_per_obj + solutions_per_obj:
+                # mixed-objective solution
+                solution = mixed_greedy_solution()
+            else:
+                # random greedy solution
+                solution = random_greedy_solution()
+
+        new_pop.append(solution)
+
+    return new_pop
+</next_generation>

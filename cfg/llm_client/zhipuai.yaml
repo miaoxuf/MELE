@@ -1,0 +1,5 @@
+_target_: utils.llm_client.zhipuai.ZhipuAIClient
+
+model: GLM-3-Turbo
+temperature: 1.0
+api_key: ${oc.env:ZHIPUAI_API_KEY,null}

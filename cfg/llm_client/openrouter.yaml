@@ -1,0 +1,6 @@
+_target_: utils.llm_client.openrouter.OpenrouterAPIClient
+
+model: deepseek/deepseek-chat-v3-0324:free
+temperature: 1.0
+api_key: ${oc.env:OPENROUTER_API_KEY,null}
+base_url: https://openrouter.ai/api/v1

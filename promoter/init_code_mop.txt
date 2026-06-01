@@ -1,0 +1,36 @@
+# You MUST return ONLY one XML block in your final answer:
+
+# <next_generation>
+# import numpy as np
+#
+# def next_generation(pops, search_trajectory, xlb, xub, POP_SIZE, N_P, current_gen, max_gen):
+#       """
+#       Build a new population for multi-objective continuous optimization (MOP).
+#       INPUT:
+#         - pops: dict containing {'individuals': numpy.ndarray (POP_SIZE, N_P), 'rankings': numpy.ndarray (POP_SIZE,)}
+#         - search_trajectory: dict with historical search data {'individuals': array, 'objectives': array, 'rankings': array}
+#         - xlb: (N_P,) numpy array, lower bounds for decision variables
+#         - xub: (N_P,) numpy array, upper bounds for decision variables
+#         - POP_SIZE: int, population size
+#         - N_P: int, number of decision variables (problem dimension)
+#         - current_gen: int, current generation number
+#         - max_gen: int, maximum number of generations
+#       OUTPUT:
+#         - new_pop: (POP_SIZE, N_P) numpy array of real-valued solutions
+#
+#       CONSTRAINTS:
+#         - Each solution must be real-valued vector within bounds: xlb <= solution <= xub
+#         - Use appropriate continuous optimization operators
+#         - Handle boundary constraints properly
+#         - Return numpy.ndarray with dtype=numpy.float64
+#
+#
+# </next_generation>
+#
+# HARD RULES (do not violate):
+# - Return EXACTLY one XML block as shown above.
+# - Keep function signature EXACTLY as written: next_generation(pops: dict, search_trajectory: dict, xlb: numpy.ndarray, xub: numpy.ndarray, POP_SIZE: int, N_P: int, current_gen: int, max_gen: int)
+# - REQUIRED: Exactly 1 function: next_generation
+# - MUST handle boundary constraints properly (xlb <= x <= xub)
+# - MUST return real-valued continuous solutions only
+# - Leverage search_trajectory for adaptive behavior and learning from history

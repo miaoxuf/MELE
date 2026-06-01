@@ -1,0 +1,4 @@
+_target_: utils.llm_client.litellm.LiteLLMClient
+
+model: claude-3-opus
+temperature: 1.0

@@ -1,0 +1,77 @@
+<next_generation>
+
+def next_generation(pop, dist_mats, rng):
+    import numpy as np
+    from motsp import (evaluate_population,
+                       nondominated_mask,
+                       pareto_ranks)
+    P = len(pop)
+    if P == 0:
+        return []
+    costs = evaluate_population(pop, dist_mats)
+
+    # Binary tournament selection on Pareto rank
+    def select_parents(pop, costs, rng):
+        P = len(pop)
+        ranks = pareto_ranks(costs)
+        def tournament():
+            i, j = rng.integers(0, P, 2)
+            if ranks[i] == ranks[j]:
+                return i if rng.random() < 0.5 else j
+            return i if ranks[i] < ranks[j] else j
+        p1_idx = tournament()
+        p2_idx = tournament()
+        while p2_idx == p1_idx and P > 1:
+            p2_idx = tournament()
+        return pop[p1_idx].copy(), pop[p2_idx].copy()
+
+    # Ordered crossover (OX)
+    def crossover(p1, p2, rng):
+        n = len(p1)
+        if n <= 2:
+            return p1.copy() if rng.random() < 0.5 else p2.copy()
+        a, b = sorted(rng.integers(0, n, 2))
+        if a == b:
+            b = (a + 1) % n
+        child = np.full(n, -1, dtype=int)
+        child[a:b] = p1[a:b]
+        taken = set(child[a:b])
+        pos = b
+        for city in np.concatenate([p2[b:], p2[:b]]):
+            if city not in taken:
+                child[pos % n] = city
+                pos += 1
+        return child
+
+    # Segment reversal mutation (80% rate)
+    def mutate(child, rng):
+        c = child.copy()
+        n = len(c)
+        if n >= 2 and rng.random() < 0.8:
+            i, j = sorted(rng.integers(0, n, 2))
+            if i != j:
+                c[i:j+1] = c[i:j+1][::-1]
+        return c
+
+    # Elite preservation (random subset of non-dominated)
+    mask = nondominated_mask(costs)
+    elites = [pop[i].copy() for i in range(P) if mask[i]]
+    new_pop = []
+    n_elite = min(len(elites), max(1, P // 5))
+    if n_elite > 0:
+        elite_indices = rng.choice(len(elites),
+                                    n_elite, replace=False)
+        new_pop = [elites[i] for i in elite_indices]
+
+    # Generate offspring with random immigrants
+    n_immigrants = max(1, P // 20)
+    while len(new_pop) < P:
+        if len(new_pop) < P - n_immigrants:
+            p1, p2 = select_parents(pop, costs, rng)
+            child = crossover(p1, p2, rng)
+            child = mutate(child, rng)
+        else:
+            child = rng.permutation(len(pop[0])).astype(int)
+        new_pop.append(child)
+    return new_pop[:P]
+</next_generation>

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+evolve/
+generation_best/
+outputs/
+thoughtbase/
+best/
+record.txt
+.idea/
+.pytest_cache/

@@ -1,0 +1,5 @@
+problem_name: MOP
+problem_type: Multi objective optimization
+obj_type: min
+metric: IGD
+func_name: next_generation
