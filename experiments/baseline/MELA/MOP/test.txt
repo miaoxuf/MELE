@@ -1,15 +1,15 @@
-﻿Loaded 13 MOP problems from D:\Research\LLM_MOEA\MELE _simple _to_github\evaluators\MOP\dataset\MOP_test.pkl
-Loaded next_generation from D:\Research\LLM_MOEA\MELE _simple _to_github\experiments\MELA\MOP\best\best_code.py
+﻿Loaded 13 MOP problems from evaluators\MOP\dataset\MOP_test.pkl
+Loaded next_generation from experiments\MELA\MOP\best\best_code.py
 Evaluating on problem 1/13: zdt1
 python.exe : Error in generation 21: 'objectives'
 At line:1 char:356
-+ ... oding utf8; & "D:/APP/anconda/envs/MELA1/python.exe" -u "evaluators\M ...
++ ... oding utf8; & "<python-env>/python.exe" -u "evaluators\M ...
 +                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
     + CategoryInfo          : NotSpecified: (Error in generation 21: 'objectives':String) [], RemoteException
     + FullyQualifiedErrorId : NativeCommandError
  
 Traceback (most recent call last):
-  File "D:\Research\LLM_MOEA\MELE _simple _to_github\evaluators\MOP\main.py", line 232, in _infill
+  File "evaluators\MOP\main.py", line 232, in _infill
     new_X = next_generation(
   File "<string>", line 75, in next_generation
   File "<string>", line 21, in surrogate_guide
@@ -17,7 +17,7 @@ Traceback (most recent call last):
 KeyError: 'objectives'
 Error in LLMMOP evolution: LLM next_generation failed at generation 21: 'objectives'
 Traceback (most recent call last):
-  File "D:\Research\LLM_MOEA\MELE _simple _to_github\evaluators\MOP\main.py", line 232, in _infill
+  File "evaluators\MOP\main.py", line 232, in _infill
     new_X = next_generation(
   File "<string>", line 75, in next_generation
   File "<string>", line 21, in surrogate_guide
@@ -27,7 +27,7 @@ KeyError: 'objectives'
 During handling of the above exception, another exception occurred:
 
 Traceback (most recent call last):
-  File "D:\Research\LLM_MOEA\MELE _simple _to_github\evaluators\MOP\main.py", line 300, in run_mop_evolution
+  File "evaluators\MOP\main.py", line 300, in run_mop_evolution
     res = minimize(
   File "D:\APP\anconda\envs\MELA1\lib\site-packages\pymoo\optimize.py", line 67, in minimize
     res = algorithm.run()
@@ -37,7 +37,7 @@ Traceback (most recent call last):
     infills = self.infill()
   File "D:\APP\anconda\envs\MELA1\lib\site-packages\pymoo\core\algorithm.py", line 190, in infill
     infills = self._infill()
-  File "D:\Research\LLM_MOEA\MELE _simple _to_github\evaluators\MOP\main.py", line 265, in _infill
+  File "evaluators\MOP\main.py", line 265, in _infill
     raise RuntimeError(f"LLM next_generation failed at generation {self.n_gen}: {e}")
 RuntimeError: LLM next_generation failed at generation 21: 'objectives'
   Run 1: IGD=inf, Gens=0

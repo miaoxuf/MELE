@@ -1,4 +1,4 @@
-Loaded next_generation from D:\Research\LLM_MOEA\MELE _simple _to_github\experiments\MOKP_3\best\best_code.py
+Loaded next_generation from experiments\MOKP_3\best\best_code.py
 Dataset: MOKPTEST.pkl (20 instances, 10 repeats each)
 Evaluating on instance 1/20: inst_0
   Run 1: HV=0.003129, Gens=200

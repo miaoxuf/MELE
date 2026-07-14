@@ -1,4 +1,4 @@
-Loaded next_generation from D:\Research\LLM_MOEA\MELE _simple _to_github\experiments\MOTSP_1\best\best_code.py
+Loaded next_generation from experiments\MOTSP_1\best\best_code.py
 Dataset: MOTSPTEST.pkl (20 instances, 10 repeats each)
 Evaluating on instance 1/20: K=2, N=190
   Run 1: HV=0.787255, Time=5.41s

@@ -8,3 +8,20 @@ best/
 record.txt
 .idea/
 .pytest_cache/
+
+# Recursive experiment runtime artifacts and caches
+**/__pycache__/
+**/*.pyc
+**/*.USERBAK
+**/outputs/
+**/test_outputs/
+**/evolve/
+**/generation_best/
+**/thoughtbase/
+**/*.npz
+**/*.pkl
+**/*.flag
+
+# Keep the reproducible best operators from ablation experiments.
+!experiments/albation/**/best/
+!experiments/albation/**/best/*.py
